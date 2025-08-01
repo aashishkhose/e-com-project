@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+    <link rel="website icon" type="png" href="../public/logo.png">
+</head>
+
+<body>
+
+    <!-- header -->
+    <div class="header">
+        <p>Diwali offer is continued till 20 october</p>
+        <div class="header-btns-div">
+            <button class="header-btns"><a href="../src/login.html" class="header-btns">sign in</a></button>
+            <button class="header-btns"><a href="../src/signUp.html" class="header-btns">sign up</a></button>
+        </div>
+    </div>
+
+    <!-- nav-section -->
+    <div class="nav-con">
+        <div class="ligo">
+            <img src="../public/logo.png" alt="" class="logo-img">
+            <p class="logo-name">
+            <p class="logo-name1">AK's</p>
+            <p class="logo-name2">Shop</p>
+            </p>
+        </div>
+        <ul class="nav-bar">
+            <li><a href="../index.html" class="nav-itm">Home</a></li>
+            <li><a href="#" class="nav-itm">About</a></li>
+            <li><a href="./products.html" class="nav-itm">Products</a></li>
+            <li><a href="./contact.html" class="nav-itm">Contact</a></li>
+            <li class="cart">
+                <a href="../index.html" class="cart-icn">
+                    <img src="../public/cart2.svg" alt="" class="svg-img">
+                    <div id="cartCount">0</div>
+                </a>
+            </li>
+        </ul>
+
+    </div>
+
+    <!-- productsSection -->
+    <div class="item-con" id="cartItemCon">
+    </div>
+
+    <template id="cartProducts">
+
+        <div class="cart-item">
+            <div class="catagory" id="catagory">computer</div>
+            <img src="" alt="" class="add-cart-img" id="prodImage">
+            <b class="card-prod-name" id="name">laptop</b>
+            <p class="disc-price" id="price">5000</p>
+            <div class="quantity">
+                <!-- <button class="quantity-btn" id="plusBtn">+</button> -->
+                <p class="quantity-no" id="quantityNo">0</p>
+                <!-- <button class="quantity-btn" id="minusBtn">-</button> -->
+            </div>
+
+            <p class="removeBtn" id="removeBtn">remove</p>
+        </div>
+
+    </template>
+
+    <!-- recipt Section -->
+    <div class="recipt-section">
+        <div class="summary" id="summary">
+            <p class="summary-heading">selected offer summary</p>
+            <div class="total-tax">
+
+                <div class="sub-total">
+                    <p>Sub Total</p>
+                    <p id="totalAmt">11399</p>
+                </div>
+
+                <div class="tax">
+                    <p>Tax: </p>
+                    <p id="tax">50</p>
+                </div>
+
+                <div class="line"></div>
+
+                <div class="Final-total">
+                    <p>Final Total: </p>
+                    <p id="grandTotal">11449</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- footer section -->
+    <div class="foot-con">
+        <div class="foot-top">
+            <div class="foot-left">
+                <div class="foot-logo">
+                    <div class="ligo">
+                        <img src="../public/logo.png" alt="" class="logo-img">
+                        <p class="logo-name">
+                        <p class="logo-name1 border-white">AK's</p>
+                        <p class="logo-name2 border-white">Shop</p>
+                        </p>
+                    </div>
+                </div>
+                <p>Welcome to Gada Electronics. your ultimate destination for cutting-edge gadgets!</p>
+                <div class="foot-img-con">
+                    <img src="../public/visa.png" alt="" class="foot-img">
+                    <img src="../public/visa.png" alt="" class="foot-img">
+                    <img src="../public/visa.png" alt="" class="foot-img">
+                    <img src="../public/visa.png" alt="" class="foot-img">
+                    <img src="../public/visa.png" alt="" class="foot-img">
+                </div>
+            </div>
+            <div class="foot-right">
+                <ul class="foot-list">
+                    <li class="list-head">Shopping</li>
+                    <li>Computer Store</li>
+                    <li>Laptop Store</li>
+                    <li>Accesories</li>
+                    <li>Sales & Discount</li>
+                </ul>
+                <ul class="foot-list">
+                    <li class="list-head">Experience</li>
+                    <li>Contact Us</li>
+                    <li>Payment Method</li>
+                    <li>Delivery</li>
+                    <li>Return and Exchange</li>
+                </ul>
+                <div class="newsletter">
+                    <h3>NEWSLETTER</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <form action="" class="news-form">
+                        <input type="email" placeholder="Your Email" class="email">
+                        <button class="news-button">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="foot-bot">
+            <div class="foot-line"></div>
+            <p class="foot-para">Designed and code by Aashish Bhai</p>
+        </div>
+    </div>
+
+    
+    <script src="cart.js" type="module"></script>
+
+</body>
+
+</html>

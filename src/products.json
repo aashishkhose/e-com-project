@@ -1,0 +1,68 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "desc": "Powerful laptop with quad-core i5 processor. 8GB RAM. 500GB SSD and a 14-inch FHD display",
+        "actPrice": "₹39999",
+        "discPrice": "₹29999",
+        "available": 50,
+        "catagory": "laptop",
+        "img": "laptop2.png",
+        "rating": "*****"
+    },
+    {
+        "id": 2,
+        "name": "Smartphone",
+        "desc": "A powerful smartphone with an octa-core processor, 8GB RAM, 128GB storage, and a 6.5-inch FHD+ display. Features a high-resolution dual-camera setup and a long-lasting 5000mAh battery.",
+        "actPrice": "₹25699",
+        "discPrice": "₹18000",
+        "available": 52,
+        "catagory": "smartphone",
+        "img": "smartphone.png",
+        "rating": "*****"
+    },
+    {
+        "id": 3,
+        "name": "Wireless Headphones",
+        "desc": "High-fidelity wireless headphones with active noise cancellation, 40mm dynamic drivers, and up to 30 hours of battery life. Features a comfortable over-ear design and Bluetooth 5.2 connectivity.",
+        "actPrice": "₹1200",
+        "discPrice": "₹800",
+        "available": 40,
+        "catagory": "headphone",
+        "img": "headphone.png",
+        "rating": "*****"
+    },
+    {
+        "id": 4,
+        "name": "Fridge",
+        "desc": "A spacious double-door refrigerator with a 300L capacity, energy-efficient inverter compressor, and multi-airflow cooling. Features toughened glass shelves and a dedicated freezer compartment.",
+        "actPrice": "₹37194",
+        "discPrice": "₹35000",
+        "available": 25,
+        "catagory": "fridge",
+        "img": "fridge.png",
+        "rating": "*****"
+    },
+    {
+        "id": 5,
+        "name": "Washing Mechine",
+        "desc": "A fully automatic front-load washing machine with a 7kg capacity, inverter motor, and multiple wash programs. Features a quick-wash mode and energy-efficient operation.",
+        "actPrice": "₹55000",
+        "discPrice": "₹42999",
+        "available": 20,
+        "catagory": "washing machine",
+        "img": "washing-mechine.png",
+        "rating": "*****"
+    },
+    {
+        "id": 6,
+        "name": "Microwave Oven",
+        "desc": "A 25L convection microwave oven with multiple auto-cook menus, digital touch controls, and even-heat distribution. Features a grill function and child lock for safety.",
+        "actPrice": "₹15000",
+        "discPrice": "₹11690",
+        "available": 30,
+        "catagory": "microwave",
+        "img": "microwave.png",
+        "rating": "*****"
+    }
+]

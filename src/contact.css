@@ -1,0 +1,53 @@
+.contact-con{
+    /* border: solid 1px black; */
+    margin: 1rem 0rem;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    gap: 5rem;
+}
+.contact-heading{
+    color: rgb(40, 40, 40);
+}
+.contact-form{
+    /* border: solid 1px black; */
+    box-shadow: 2px 2px 8px 1px rgb(165, 165, 165);
+    width: 65vw;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width:fit-content;
+    gap: 0.6rem;
+}
+.sumbit-button{
+    border: none;
+    background-color: rgb(0, 115, 255);
+    color: white;
+    padding: 0.5rem;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+    transition: all 250ms;
+}
+.sumbit-button:hover{
+    background-color: rgb(255, 61, 61);
+}
+.conInp{
+    border: none;
+    padding: 0.5rem;
+    box-shadow: 2px 2px 5px 1px rgb(165, 165, 165);
+    border-radius: 2px;
+}
+textarea{
+    border: none;
+    padding: 0.5rem;
+    box-shadow: 2px 2px 5px 1px rgb(165, 165, 165);
+    border-radius: 2px;
+}
+.location-img{
+    box-shadow: 2px 2px 5px 1px rgb(165, 165, 165);
+    border-radius: 4px;
+    width: 50rem;
+}
